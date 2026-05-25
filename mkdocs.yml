@@ -1,0 +1,46 @@
+site_name: HTS 文件格式中文手册
+site_description: SAM/BAM/CRAM 与 VCF 文件格式中文电子书
+
+theme:
+  name: material
+  language: zh
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - content.code.copy
+    - search.highlight
+    - search.suggest
+  palette:
+    - scheme: default
+      primary: teal
+      accent: deep orange
+
+nav:
+  - 首页: index.md
+  - SAM/BAM/CRAM:
+      - 总览与心智模型: sam-bam-cram.md
+      - SAM flag 在线解释器: flag-explainer.md
+  - VCF:
+      - VCF 格式指南: vcf.md
+  - 参考资料: references.md
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - toc:
+      permalink: true
+
+extra_css:
+  - assets/site.css
+
+extra_javascript:
+  - assets/flag-explainer.js
